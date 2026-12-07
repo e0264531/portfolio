@@ -1,0 +1,204 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #faf7f4;
+  color: #292331;
+  font: 17px/1.6 Arial, sans-serif;
+}
+
+.wrap {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+header {
+  background: #fff;
+  border-bottom: 1px solid #e7dce4;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 21px 0;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 24px;
+  text-decoration:none;
+  color: #633455;
+}
+
+.brand span {
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+nav a {
+  color: #292331;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+nav a[aria-current] {
+  color: #633455;
+  border-bottom: 2px solid #633455;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 60px;
+  padding: 68px 0 48px;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #633455;
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-size: clamp(36px, 5vw, 62px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin: 0 0 20px;
+}
+
+h2 {
+  font-size: 30px;
+  margin: 0 0 22px;
+}
+
+h3 {
+  font-size: 23px;
+  margin: 8px 0;
+}
+
+.lead {
+  font-size: 23px;
+  line-height: 1.4;
+  color: #633455;
+  font-weight: bold;
+}
+
+.button {
+  display: inline-block;
+  background: #633455;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: #43213a;
+}
+
+a {
+  color: #633455;
+}
+
+a:focus-visible {
+  outline: 3px solid #633455;
+  outline-offset: 4px;
+}
+
+.skip {
+  position: absolute;
+  left: 10px;
+  top: -100px;
+  background: white;
+  padding: 10px;
+}
+
+.skip:focus {
+  top: 10px;
+}
+
+.skills {
+  padding: 16px 0 48px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+article {
+  background: white;
+  border: 1px solid #e7dce4;
+  border-radius: 12px;
+  padding: 24px;
+  transition: box-shadow .2s;
+}
+
+article:hover,
+article:focus-within {
+  box-shadow: 0 6px 18px #63345522;
+}
+
+article span {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #633455;
+  font-weight: bold;
+}
+
+article p {
+  margin: 0 0 10px;
+}
+
+.inner {
+  padding: 65px 0;
+  min-height: 65vh;
+  max-width: 100%;
+}
+
+.inner > p {
+  max-width: 760px;
+}
+
+footer {
+  background: #292331;
+  color: #fff;
+  padding: 20px 0;
+  font-size: 14px;
+}
+
+footer span {
+  float: right;
+  color: #e8dce7;
+}
+
+@media (max-width: 700px) {
+  .top {
+    flex-direction: column;
+    align-items: flex-start; /* Cut off in original snippet—assumed flex-start */
+  }
+  /* Add any remaining mobile styles and closing bracket here */
+}
